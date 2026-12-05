@@ -1,21 +1,270 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="my">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#fff5f8"><meta name="description" content="Novel BYMA — အညာမြေမှချယ်ရီတစ်ပွင့်">
-<title>Novel BYMA — အညာမြေမှချယ်ရီတစ်ပွင့်</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eee5d3">
+<meta name="description" content="Novel BYMA - အညာမြေမှချယ်ရီတစ်ပွင့်">
+<title>အညာမြေမှချယ်ရီတစ်ပွင့် | Novel BYMA</title>
+
 <style>
-:root{--ink:#542238;--muted:#987383;--pink:#c72f62;--rose:#f6d5e0;--line:#f1dce4;--glass:rgba(255,255,255,.76)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Myanmar",sans-serif;background:radial-gradient(ellipse at 85% 90%,#f5b8cb55,transparent 35%),linear-gradient(145deg,#fffafd,#fff0f5 58%,#ffe9f0);overflow-x:hidden}
-.petal{position:fixed;top:-24px;z-index:0;pointer-events:none;color:#e88eaa;opacity:.6;animation:fall linear infinite;will-change:transform}@keyframes fall{to{transform:translate3d(70px,110vh,0) rotate(420deg)}}
-.wrap{position:relative;z-index:1;width:min(1080px,calc(100% - 28px));margin:auto;padding:18px 0 44px}.nav,.panel{background:var(--glass);border:1px solid #fff;box-shadow:0 12px 38px #a64a6812,inset 0 1px #ffffffc9;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}.nav{border-radius:22px;padding:13px 18px;display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.brand{font-weight:800;letter-spacing:.2px;color:var(--pink);font-size:18px}.edition{font-size:12px;color:#a44d6b;background:#fff0f5;border:1px solid #f8d9e4;border-radius:99px;padding:7px 12px}
-.hero{display:grid;grid-template-columns:210px 1fr;gap:30px;align-items:center;padding:28px;border-radius:30px}.cover{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;box-shadow:0 12px 28px #55233828;border:5px solid white}.eyebrow{font-size:12px;color:#bc6480;letter-spacing:.4px}.hero h1{font-size:clamp(24px,4vw,38px);line-height:1.5;margin:8px 0;color:#9f244d}.desc{color:var(--muted);line-height:2;font-size:14px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:99px;padding:13px 23px;font-weight:700;font-size:14px;transition:transform .18s ease,box-shadow .18s ease}.btn:active{transform:scale(.97)}.primary{color:#fff;background:linear-gradient(120deg,#e84d7c,#a9154b);box-shadow:0 8px 20px #c72f6233}.secondary{color:#a62954;background:#fff;border:1px solid #e8a9bd;box-shadow:0 4px 12px #c72f6210}
-.panel{border-radius:28px;padding:22px;margin-top:22px}.panel h2{font-size:17px;margin:0 0 15px;color:#a52b55}.chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.chapter{padding:13px 14px;background:#ffffffb8;border:1px solid var(--line);border-radius:15px;color:#85566a;font-size:13px}.note{color:#a17d8b;font-size:12px;line-height:1.9;margin:14px 2px 0}footer{text-align:center;color:#b38a99;font-size:12px;padding:30px 8px}
-@media(max-width:650px){.wrap{width:calc(100% - 20px);padding-top:10px}.nav{margin-bottom:14px;padding:12px 14px}.hero{grid-template-columns:105px 1fr;gap:16px;padding:16px;border-radius:23px}.cover{border-width:3px;border-radius:13px}.hero h1{font-size:20px}.desc{font-size:12px;line-height:1.8}.eyebrow{font-size:10px}.actions{gap:8px;margin-top:13px}.btn{padding:11px 14px;font-size:12px}.panel{padding:16px;border-radius:22px;margin-top:15px}.chapters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.chapter{padding:11px 10px;font-size:12px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-</style></head><body>
-<div aria-hidden="true" class="petal" style="left:8%;animation-duration:16s">✿</div><div aria-hidden="true" class="petal" style="left:28%;animation-duration:21s;animation-delay:-8s">❀</div><div aria-hidden="true" class="petal" style="left:53%;animation-duration:18s;animation-delay:-4s">✿</div><div aria-hidden="true" class="petal" style="left:76%;animation-duration:23s;animation-delay:-12s">❀</div><div aria-hidden="true" class="petal" style="left:91%;animation-duration:19s;animation-delay:-6s">✿</div>
-<main class="wrap"><header class="nav"><div class="brand">🌸 Novel BYMA</div><div class="edition">Cherry Liquid Edition</div></header>
-<section class="panel hero"><img class="cover" src="cover.jpg" alt="အညာမြေမှချယ်ရီတစ်ပွင့် စာအုပ်အဖုံး" onerror="this.style.display='none'"><div><div class="eyebrow">✿ Novel BYMA · Featured eBook</div><h1>အညာမြေမှချယ်ရီတစ်ပွင့်</h1><p class="desc">မူရင်း PDF စာအုပ်ကို စာမျက်နှာအပြည့်အစုံဖြင့် Website ထဲမှာ တိုက်ရိုက်ဖတ်ရှုနိုင်ပါသည်။</p><div class="actions"><a class="btn primary" href="reader.html">▣ ဖတ်မည်</a><a class="btn secondary" href="book.pdf" download>⬇ PDF Download</a></div></div></section>
-<section class="panel"><h2>🌸 စာအုပ်အချက်အလက်</h2><div class="chapters"><div class="chapter">📖 စာမျက်နှာ — ၇၅ မျက်နှာ</div><div class="chapter">📄 မူရင်း PDF</div><div class="chapter">🌷 Online Reader</div><div class="chapter">⬇ တိုက်ရိုက် Download</div></div><p class="note">ဖတ်မည်ကိုနှိပ်ပါက စာအုပ်ကို Website ထဲတွင် ဖွင့်ပေးပါမည်။ Download ခလုတ်မှ မူရင်း PDF ကို ရယူနိုင်ပါသည်။</p></section>
-<footer>© 2026 Novel BYMA · Made for readers</footer></main></body></html>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Myanmar:wght@400;500;600;700&display=swap');
+
+:root {
+  --paper:#f2eadb;
+  --cream:#e8dcc7;
+  --ink:#382d25;
+  --muted:#867665;
+  --gold:#a17b48;
+  --line:#d7c7ad;
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+
+body {
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Noto Serif Myanmar',serif;
+  line-height:1.9;
+}
+
+header {
+  padding:22px 7%;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo {
+  font-size:19px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.logo span {color:var(--gold)}
+
+nav a {
+  color:var(--muted);
+  text-decoration:none;
+  font-size:13px;
+  margin-left:20px;
+}
+
+.hero {
+  max-width:1050px;
+  margin:65px auto;
+  padding:25px;
+  display:grid;
+  grid-template-columns:0.85fr 1.15fr;
+  gap:65px;
+  align-items:center;
+}
+
+.cover {
+  background:#dfd0b7;
+  padding:15px;
+  box-shadow:12px 15px 30px #382d2520;
+  transform:rotate(-2deg);
+}
+
+.cover img {
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.label {
+  color:var(--gold);
+  letter-spacing:3px;
+  font-size:12px;
+  margin-bottom:18px;
+}
+
+h1 {
+  font-size:clamp(27px,4vw,43px);
+  line-height:1.8;
+  margin-bottom:18px;
+}
+
+.description {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:28px;
+}
+
+.buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.btn {
+  display:inline-block;
+  padding:12px 23px;
+  text-decoration:none;
+  font-size:13px;
+  transition:.2s;
+}
+
+.primary {
+  background:var(--ink);
+  color:var(--paper);
+}
+
+.secondary {
+  border:1px solid var(--gold);
+  color:var(--ink);
+}
+
+.btn:hover {
+  transform:translateY(-3px);
+  opacity:.8;
+}
+
+.info {
+  max-width:900px;
+  margin:30px auto 80px;
+  padding:35px 25px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  text-align:center;
+}
+
+.info h2 {
+  font-size:21px;
+  margin-bottom:25px;
+}
+
+.details {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.detail {
+  padding:15px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.detail strong {
+  display:block;
+  color:var(--ink);
+  font-size:16px;
+  margin-bottom:5px;
+}
+
+.quote {
+  text-align:center;
+  padding:45px 20px;
+  color:var(--gold);
+  font-size:15px;
+  font-style:italic;
+}
+
+footer {
+  border-top:1px solid var(--line);
+  padding:25px;
+  text-align:center;
+  color:var(--muted);
+  font-size:12px;
+}
+
+@media(max-width:650px) {
+  header {padding:16px 5%}
+  nav a {margin-left:10px;font-size:11px}
+  .hero {
+    grid-template-columns:1fr;
+    gap:35px;
+    margin:35px auto;
+    max-width:450px;
+  }
+  .cover {max-width:270px;margin:auto}
+  .details {grid-template-columns:1fr}
+  .info {margin:20px 20px 50px}
+  .hero-content {text-align:center}
+  .buttons {justify-content:center}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✿ NOVEL <span>BYMA</span></div>
+  <nav>
+    <a href="index.html">မူလစာမျက်နှာ</a>
+    <a href="reader.html">စာဖတ်ရန်</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+
+  <div class="cover">
+    <img src="cover.jpg"
+    alt="အညာမြေမှချယ်ရီတစ်ပွင့် စာအုပ်အဖုံး">
+  </div>
+
+  <div class="hero-content">
+    <div class="label">✦ FEATURED EBOOK ✦</div>
+
+    <h1>အညာမြေမှချယ်ရီတစ်ပွင့်</h1>
+
+    <p class="description">
+      စာမျက်နှာများကြားတွင် သိမ်းဆည်းထားသော
+      ဇာတ်လမ်းတစ်ပုဒ်။ စာအုပ်တစ်အုပ်၏
+      စာမျက်နှာတိုင်းမှာ ကိုယ်ပိုင်အမှတ်တရတစ်ခု ရှိနေသည်။
+    </p>
+
+    <div class="buttons">
+      <a class="btn primary" href="reader.html">
+        📖 စတင်ဖတ်ရှုမည်
+      </a>
+
+      <a class="btn secondary" href="book.pdf" download>
+        ↓ PDF Download
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<section class="info">
+  <h2>✦ စာအုပ်အချက်အလက် ✦</h2>
+
+  <div class="details">
+    <div class="detail">
+      <strong>၇၅</strong>
+      စာမျက်နှာ
+    </div>
+
+    <div class="detail">
+      <strong>PDF</strong>
+      မူရင်းစာအုပ်
+    </div>
+
+    <div class="detail">
+      <strong>Online</strong>
+      Reader
+    </div>
+  </div>
+</section>
+
+<div class="quote">
+  “စာအုပ်တစ်အုပ်သည် ကမ္ဘာတစ်ခုကို ဖွင့်ပေးနိုင်သည်။”
+</div>
+
+</main>
+
+<footer>
+  © 2026 NOVEL BYMA · Made for readers
+  <br>
+  ✿ A little world between the pages ✿
+</footer>
+
+</body>
+</html>
